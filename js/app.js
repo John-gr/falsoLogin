@@ -1,12 +1,12 @@
 let btnAceptar=document.getElementById("btnAceptar");
 let hint=document.getElementById("hint");
 function login(){
-    let email=document.getElementById("email");
-    let password=document.getElementById("password");
-    if(email==null){
+    let email=document.getElementById("email").value;
+    let password=document.getElementById("password").value;
+    if(email==""){
         hint.innerHTML="<p>Falta el correo</p>"
     }
-    if(password==null){
+    if(password==""){
         hint.innerHTML="<p>Falta la contraseña</p>"
     }
 }
